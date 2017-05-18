@@ -2,7 +2,7 @@
 
 This is a short tutorial on how to use the main Requirements Bazaar frontend available on https://requirements-bazaar.org/.
 
-Requirements Bazaar is an tool for online, Web-based continuous open innovation. It brings together diverse stakeholders interested in creating and improving an innovative idea or even product. All content on Requirements Bazaar is public currently.
+Requirements Bazaar is an online tool for Web-based continuous open innovation. It brings together diverse stakeholders interested in creating and improving an innovative idea or even product. All content on Requirements Bazaar is public currently.
 
 In the following, you find a short description of the main functionalities of the site. Please note, that this is just a suggestion on how to use the tool. We do not impose any standards on you - you are totally free in how you organize your community's ideas! Rather, we want to learn from your patterns to improve the platform over time.
 
@@ -13,3 +13,15 @@ Requirements Bazaar is organized into _projects_, _categories _and _requirements
 After selecting a project, you see the project's frontpage. As an example, let's look at the Requirements Bazaar's own project page: https://requirements-bazaar.org/projects/2. It contains a list of all categories available under the Requirements Bazaar's project. Categories are totally up to the specific project you selected. It is rather unlikely that any two projects have the same list of categories. In the case of this example, you will find rather technical categories like "ReqBaz Frontend" or "WordPress Integration", but also other category types like "Target Communities" where we discuss possible applications of the Requirements Bazaar in other contexts outside of software development.
 
 Once you select a category, you get to see the requirements list. This is probably the view that you will be working most with in Requirements Bazaar. It is a list of ideas, requirements, suggestions, bug reports or whatever you think of that improves an existing product or idea. Let's look at the "Target Communities" category of Requirements Bazaar: https://requirements-bazaar.org/projects/2/categories/532. You see various requirements like "Citizen science" or "Clubs and associations". Once you click the title of a requirement, it opens up to reveal attachment images and comments.
+
+
+### Requirements Bazaar Account
+
+There are many more functionalities available in Requirements Bazaar after logging in with your account. Requirements Bazaar is using the "Learning Layers" single sign-on solution. It works just like your Google account and allows you to log in on various sites. To create an account, click the gray "Sign in" button on top right of the page. In the new window, click "Register a new account" just below the username and password fields. After creating an account, use your credentials for logging into Requirements Bazaar. You can now vote for, follow, develop and comment requirements. To see your options, open a requirement in the list of requirements: https://requirements-bazaar.org/projects/2/categories/2. It will reveal a "Add a comment..." box on the bottom of the requirement. To access further functionalities, use the three-dots icon on the top right of the requirement. To vote for a requirement, click the star button on the top of the requirement. Once you voted for a requirement, the star becomes orange. To unvote, simply click the star again.
+* vote: by voting, you express that you support the goals of this requirement.
+* follow: by following requirements, you get email notifications once somebody else changes the requirement.
+* develop: by developing requirements, you commit yourself to realize the idea expressed in the requirement.
+* lead developer: by becoming the lead developer, you become responsible for the requirement and its development.
+* edit: to change the title or description of a requirement, use the edit functionality.
+* mark as done: once a requirement gets fulfilled, mark it as done.
+To see requirements that have been marked as done, use the dropdown button with the notepad icon on the top of the requirements list. The icon will change into a notepad with a checkmark.
