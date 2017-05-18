@@ -24,4 +24,5 @@ There are many more functionalities available in Requirements Bazaar after loggi
 * lead developer: by becoming the lead developer, you become responsible for the requirement and its development.
 * edit: to change the title or description of a requirement, use the edit functionality.
 * mark as done: once a requirement gets fulfilled, mark it as done.
+
 To see requirements that have been marked as done, use the dropdown button with the notepad icon on the top of the requirements list. The icon will change into a notepad with a checkmark.
