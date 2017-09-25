@@ -15,6 +15,8 @@ Once you select a category, you get to see the requirements list. This is probab
 ### Working with Requirements Bazaar
 There are many more functionalities available in Requirements Bazaar after logging in with your account. Requirements Bazaar is using the "Learning Layers" single sign-on solution. It works just like your Google account and allows you to log in to various sites. To create an account, click the gray "Sign in" button on top right of the page. In the new window, click "Register a new account" just below the username and password fields. After creating an account, use your credentials for logging into Requirements Bazaar. You can now vote for requirements to show which ideas you like. Also you can contributing by commenting to requirements or add you as an developer who is helping to realizing the requirement. You have also the possiblity to follow _projects_, _categories_ and _requirements_ to get e-mail notifications about any contributions in one of these elements. You can comment to a requirement by open it and add your comment under the descrition. To access further functionalities, use the three-dots icon on the top right of the requirement. To vote for a requirement, click the star button on the top of the requirement. Once you voted for a requirement, the star becomes orange. To unvote, simply click the star again.
 
+![Working on a Requirement](https://media.giphy.com/media/KXna2MGwx4rxC/giphy.gif)
+
 * vote: by voting, you express your support of the goals of this requirement.
 * follow: by following requirements, you get email notifications once somebody else changes the requirement.
 * develop: by developing requirements, you commit yourself to realize the idea expressed in the requirement.
